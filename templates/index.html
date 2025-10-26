@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Code Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Code Assistant</h1>
+        <textarea id="userPrompt" placeholder="Paste your code or write your question here..."></textarea>
+        <button id="solveBtn">Solve</button>
+
+        <h2>AI Answer:</h2>
+        <pre id="aiAnswer"></pre>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
